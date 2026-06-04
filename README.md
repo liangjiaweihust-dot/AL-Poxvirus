@@ -50,7 +50,7 @@ Design principle: **one command = one step**. You run cold-start or a single AL 
 **Yes — default is triple-model** (ChemBERTa + GNEprop + RF). After setup you can cold-start and iterate.
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USER/compound_active_learning.git
+git clone https://github.com/liangjiaweihust-dot/AL-Poxvirus.git
 cd compound_active_learning
 
 # 1) Python env
