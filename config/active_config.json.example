@@ -1,0 +1,19 @@
+{
+  "model": {
+    "chemberta_model_name": "vendor/chemberta/DeepChem-ChemBERTa-77M-MLM"
+  },
+  "gneprop": {
+    "gneprop_root": "/path/to/gneprop/code",
+    "conda_env": "gneprop",
+    "supervised_release_root": "vendor/gneprop/models/20250801-182534",
+    "supervised_pretrain_fold": 0,
+    "max_epochs": 100,
+    "gpus": 1,
+    "train_batch_size": 32
+  },
+  "triple": {
+    "enabled": true,
+    "advanced_selection": true,
+    "fusion_mode": "logit_sum"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "model": {
+    "chemberta_model_name": "DeepChem/ChemBERTa-77M-MLM",
+    "embedding_dim": 384,
+    "dropout": 0.3,
+    "max_length": 256
+  },
+  "training": {
+    "learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "num_epochs": 200,
+    "batch_size": 32,
+    "n_splits": 5,
+    "early_stopping_patience": 30
+  },
+  "loss": {
+    "weight_bce": 1.0,
+    "weight_ordinal": 0.5,
+    "entropy_weight": 0.0,
+    "temperature": 15.0
+  },
+  "phase": {
+    "phase_i_budget": 2500,
+    "phase_ii_budget": 800,
+    "phase_i_batch_size": 75,
+    "phase_ii_batch_size": 75,
+    "phase_i_tau": 10.0,
+    "phase_ii_tau": 20.0
+  },
+  "sampling": {
+    "alpha_phase1": 0.5,
+    "beta_phase1": 0.3,
+    "alpha_phase2": 0.7,
+    "beta_phase2": 0.8,
+    "gamma_phase2": 0.5,
+    "target_hit_rate": 0.3
+  },
+  "gneprop": {
+    "gneprop_root": "/data/soft/gneprop",
+    "conda_env": "gneprop",
+    "supervised_release_root": "/data/Virus/poxvirus/compound_active_learning/vendor/gneprop/models/20250801-182534",
+    "supervised_pretrain_fold": 0,
+    "max_epochs": 100,
+    "gpus": 1,
+    "train_batch_size": 32
+  },
+  "triple": {
+    "enabled": true,
+    "advanced_selection": true,
+    "fusion_mode": "logit_sum",
+    "portfolio_fracs": [
+      0.72,
+      0.14,
+      0.14
+    ],
+    "triple_strict_start_iter": 4
+  }
+}
